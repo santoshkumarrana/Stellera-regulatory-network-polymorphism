@@ -42,6 +42,4 @@ MIT License.
 
 **Contact**
 
-Santosh Kumar Rana
-
-Youngstown State University
+Santosh Kumar Rana, Youngstown State University
