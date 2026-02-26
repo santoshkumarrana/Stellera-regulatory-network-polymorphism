@@ -41,5 +41,7 @@ Key R packages: DESeq2 v1.42, edgeR v3.44, limma v3.58, WGCNA v1.72-5, vegan v2.
 MIT License.
 
 **Contact**
-Santosh Kumar Rana Magar
+
+Santosh Kumar Rana
+
 Youngstown State University
