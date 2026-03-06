@@ -20,13 +20,11 @@ NCBI TSA accessions: XXXX–XXXX
 
 3. data_processed/ – Processed datasets used in analyses
 
-4. figures_source/ – Data underlying figure panels
+4. source_data/ – Source Data file submitted to journal
 
-5. source_data/ – Source Data file submitted to journal
+5. environment/ – Software versions and R session information
 
-6. environment/ – Software versions and R session information
-
-7. docs/ – Workflow description
+6. docs/ – Workflow description
 
 **Reproducibility**
 Analyses were performed using the following software:
