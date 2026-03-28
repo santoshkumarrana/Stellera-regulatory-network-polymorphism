@@ -14,17 +14,11 @@ Transcriptome assemblies:
 NCBI TSA accessions: XXXX–XXXX
 
 **Repository structure**
-
 1. scripts/ – Analysis pipeline (quality control → expression → networks → eco-evolutionary analyses)
-
 2. metadata/ – Sample and population information
-
 3. data_processed/ – Processed datasets used in analyses (big size data uploaded in Zenodo)
-
 4. source_data/ – Source Data file submitted to journal
-
 5. environment/ – Software versions and R session information
-
 6. docs/ – Workflow description
 
 **Reproducibility**
@@ -40,5 +34,4 @@ Key R packages: DESeq2 v1.42, edgeR v3.44, limma v3.58, WGCNA v1.72-5, vegan v2.
 MIT License.
 
 **Contact**
-
 Santosh Kumar Rana, Youngstown State University
