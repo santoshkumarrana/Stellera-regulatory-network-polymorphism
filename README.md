@@ -18,7 +18,7 @@ NCBI TSA accessions: XXXX–XXXX
 
 2. metadata/ – Sample and population information
 
-3. data_processed/ – Processed datasets used in analyses
+3. data_processed/ – Processed datasets used in analyses (big size data uploaded in Zenodo)
 
 4. source_data/ – Source Data file submitted to journal
 
