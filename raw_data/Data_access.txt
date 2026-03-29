@@ -1,0 +1,9 @@
+DATA ACCESSIBILITY
+
+Raw RNA-seq reads generated in this study have been deposited in the NCBI Sequence Read Archive (SRA) under BioProject accession PRJNAxxxxxx.
+
+De novo transcriptome assemblies generated using Trinity have been deposited in the NCBI Transcriptome Shotgun Assembly (TSA) database under accession numbers XXXX–XXXX.
+
+All associated metadata linking sample identifiers to SRA accessions are provided in the file "accessions.tsv" within this repository.
+
+Processed data, including expression matrices, differential expression results, and downstream analyses, are available in the "results/" directory of this repository.
