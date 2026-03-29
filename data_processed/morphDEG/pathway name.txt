@@ -1,4 +1,0 @@
-"ko00941" = "Flavonoid",
-  "ko00942" = "Anthocyanin",
-  "ko00940" = "Phenylpropanoid",
-  "ko00906" = "Carotenoid"
