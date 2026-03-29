@@ -1,9 +1,27 @@
 cff-version: 1.2.0
-title: Canalized regulatory networks stabilize floral polymorphism and enable localized transgression
-authors:
+title: "Canalized gene regulatory networks stabilize floral polymorphism and enable modular transgressive expression in Stellera chamaejasme"
+message: "If you use this repository, please cite the associated manuscript and dataset."
+type: software
 
-* family-names: Rana Magar
-  given-names: Santosh Kumar
-  date-released: 2026
-  license: MIT
-  repository-code: https://github.com/santoshkumarrana/Canalized-regulatory-networks-stabilize-floral-polymorphism-and-enable-localized-transgression
+authors:
+  - family-names: "Rana"
+    given-names: "Santosh Kumar"
+    orcid: "https://orcid.org/0000-0001-7812-9267"   
+
+repository-code: "https://github.com/santoshkumarrana/stellera-regulatory-network-polymorphism"
+
+abstract: "This repository contains scripts, processed data, and analysis workflows for investigating canalized gene regulatory networks underlying floral polymorphism in Stellera chamaejasme using transcriptome data."
+
+keywords:
+  - transcriptomics
+  - gene regulatory networks
+  - floral polymorphism
+  - WGCNA
+  - DESeq2
+  - KEGG
+  - plant evolution
+
+license: "MIT"
+
+version: "1.0.0"
+date-released: 2026-08-01  
