@@ -16,7 +16,7 @@ NCBI TSA accessions: XXXX–XXXX
 
 **Repository structure**
 1. scripts/ – Analysis pipeline (quality control → expression → networks → eco-evolutionary analyses)
-2. metadata/ – Sample and population information
+2. metadata/ – Sample and population information, including reflectance data
 3. data_processed/ – Processed datasets used in analyses 
 4. source_data/ – Source Data file submitted to journal
 5. environment/ – Software versions and R session information
