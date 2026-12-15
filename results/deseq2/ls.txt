@@ -8,7 +8,6 @@ S3_8_quant	pp
 S5_2_quant	rwh
 S7_1_quant	rwh
 S7_2_quant	rwh
-S7_3_quant	rwh
 S8_3_quant	pp
 S8_4_quant	pp
 S8_5_quant	pp
